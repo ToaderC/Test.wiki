@@ -1,6 +1,6 @@
-Welcome to the Test wiki!
-
 <a name="top"/>
+
+Welcome to the Test wiki!
 
 A lot of text  
 A lot of text  
